@@ -25,7 +25,7 @@
 
 /* Development Build Macro Definitions */
 
-#define CI_LAB_BUILD_NUMBER   1 /*!< Development Build: Number of commits since baseline */
+#define CI_LAB_BUILD_NUMBER   2
 #define CI_LAB_BUILD_BASELINE "v7.0.2"
 #define CI_LAB_BUILD_CODENAME "Draco" /**< @brief: Development: Code name for the current build */
 
